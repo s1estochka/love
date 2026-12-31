@@ -1,0 +1,58 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#10182A">
+<meta name="description" content="Одна маленька новорічна історія"><title>Для тебе, Манюню ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='85' font-size='85'>❤️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,600&family=Manrope:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="sky" aria-hidden="true"></canvas><div id="shade"></div><div id="progress"></div>
+<button id="music">♫ Увімкнути музику</button><audio id="piano" src="assets/music/piano.mp3" loop preload="none"></audio>
+<main>
+<section class="screen active"><p class="small r">31 грудня · одна маленька історія</p>
+<h1 class="r">Для тебе,<br><em>Манюню</em> ❤️</h1>
+<p class="r">У цю особливу ніч мені захотілося подарувати тобі не просто привітання, а кілька щирих слів...</p>
+<button class="btn next r">Відкрити моє привітання</button></section>
+
+<section class="screen"><article class="letter"><span class="star">✦ ✧ ✦</span>
+<p class="r">Манюню, вітаю тебе з Новим роком! ❤️</p>
+<p class="r">Хочу побажати тобі, щоб цей рік був наповнений щасливими моментами, щирими посмішками, приємними несподіванками та здійсненням найзаповітніших мрій.</p>
+<p class="r">Нехай у твоєму житті буде якомога більше приводів радіти, нехай поруч будуть люди, які цінують тебе, підтримують і дарують тепло.</p>
+<p class="r">Бажаю тобі внутрішнього спокою, натхнення, впевненості в собі та безліч прекрасних моментів.</p>
+<p class="r">І знаєш... Я справді радий, що ти з'явилася в моєму житті. ❤️</p>
+<p class="sign r">З теплом, від мене ❤️</p><button class="btn next r">Далі</button></article></section>
+
+<section class="screen wide"><h2 class="r">Моменти, які хочеться зберегти...</h2>
+<p class="r">Кажуть, що найкращі моменти не завжди можна передати словами. Але деякі з них хочеться зберегти назавжди.</p>
+<div id="gallery"></div><p id="empty" hidden>Тут з'являться фотографії з папки assets/images</p>
+<button class="btn next r">Є ще дещо...</button></section>
+
+<section class="screen" data-sky="heart"><p class="r">Знаєш, Манюню...</p>
+<p class="r">Мені подобається спілкуватися з тобою, дізнаватися тебе краще, бачити твої посмішки та просто знати, що ти є.</p>
+<p class="r">Іноді навіть звичайний день стає набагато приємнішим завдяки одній людині.</p>
+<p class="r">Я не знаю, що саме принесе нам новий рік, але мені дуже хотілося б, щоб у ньому було більше наших розмов, усмішок, зустрічей і моментів, які згодом захочеться згадувати з теплом.</p>
+<p class="r">Ти справді особлива для мене. ❤️</p><button class="btn next r">І наостанок...</button></section>
+
+<section class="screen" data-sky="dark"><h2 class="r">Манюню...</h2>
+<p class="r">Є дещо, про що я давно хотів тобі сказати.</p>
+<p class="r">Я трохи хвилююся, але все ж хочу запитати тебе про одну важливу для мене річ...</p>
+<button class="btn next r" data-delay="2">Я готовий запитати</button></section>
+
+<section class="screen" data-sky="heart"><h2 class="r">Манюню... ❤️</h2>
+<p class="r">Я дуже хотів би, щоб цей рік став початком чогось особливого для нас.</p>
+<p class="r">Мені хочеться проводити з тобою більше часу, створювати спільні спогади, підтримувати тебе та дарувати тобі посмішку.</p>
+<p class="r">Тому я хочу запитати...</p>
+<h2 class="question r" data-delay="1.5">Манюню, ти погодишся бути моєю дівчиною? ❤️</h2>
+<div class="choices r"><button class="btn" id="yes">Так, із задоволенням ❤️</button><button class="btn" id="later">Мені потрібно трохи часу подумати</button></div></section>
+
+<section class="screen" id="a-yes" data-sky="party"><h2 class="r">Ти щойно зробила мене неймовірно щасливим! ❤️</h2>
+<p class="r">Здається, цей Новий рік став для мене ще особливішим.</p><p class="r">Дякую тобі, Манюню.</p>
+<p class="r">Нехай це буде початком нашої маленької, але дуже особливої історії. ❤️</p></section>
+
+<section class="screen" id="a-later"><h2 class="r">Звісно, Манюню ❤️</h2>
+<p class="r">Не поспішай. Я поважаю твої почуття та твоє рішення.</p>
+<p class="r">Для мене було важливо просто бути щирим із тобою та сказати те, що я відчуваю.</p>
+<p class="r">У будь-якому разі бажаю тобі найщасливішого року!</p></section>
+</main>
+<dialog id="box"><button class="x" aria-label="Закрити">✕</button><button class="prev" aria-label="Попереднє фото">‹</button><img alt="Фотографія"><button class="nxt" aria-label="Наступне фото">›</button></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/animations.js"></script><script src="js/main.js"></script></body></html>

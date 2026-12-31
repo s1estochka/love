@@ -58,3 +58,11 @@ box.onclick = e => { if(e.target===box) box.close(); };
 box.onkeydown = e => { if(e.key==='ArrowLeft') open(current-1); if(e.key==='ArrowRight') open(current+1); };
 big.ontouchstart = e => startX = e.touches[0].clientX;
 big.ontouchend = e => { const d = e.changedTouches[0].clientX-startX; if(Math.abs(d)>50) open(current+(d<0?1:-1)); };
+
+document.querySelectorAll('.send').forEach(b => b.onclick = async () => {
+  const text = b.dataset.msg;
+  try {
+    if(navigator.share) await navigator.share({text});
+    else { await navigator.clipboard.writeText(text); b.textContent = 'Скопійовано. Встав у наш чат ❤️'; }
+  } catch(e) { if(e.name !== 'AbortError') b.textContent = 'Напиши мені свою відповідь ❤️'; }
+});
